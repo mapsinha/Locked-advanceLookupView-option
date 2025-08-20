@@ -1,0 +1,41 @@
+<parameters>
+    <!-- 
+      ********** DEPLOYMENT INSTRUCTIONS **********
+
+      1️⃣ In Dev Environment:
+          - Create a new Solution (e.g., School_Solution).
+          - Add the required components:
+              ✔ Student Table (because BPF is based on this)
+              ✔ Application Table (because lookup field comes from here)
+              ✔ Business Process Flow (Student BPF where field exists)
+
+      2️⃣ Export the solution as Unmanaged.
+
+      3️⃣ Open the exported ZIP → extract → edit customizations.xml
+
+      4️⃣ Inside the <control> tag for the lookup field,
+          add the following parameters:
+
+              <DefaultViewId>{5896c1f6-797f-4440-b976-dd4178d8b59d}</DefaultViewId>
+              <DisableViewPicker>true</DisableViewPicker>
+
+      5️⃣ Save and re-zip the solution.
+
+      6️⃣ Import the updated solution back into Dev.
+          - After import, click "Publish All Customizations".
+
+      7️⃣ Test in Dev:
+          - Open the BPF.
+          - Check that the Advanced Lookup → View Dropdown is locked.
+
+      8️⃣ If working fine:
+          - Export solution as Managed.
+          - Import Managed solution into QA.
+          - After QA approval, import into Prod.
+
+      **********************************************
+    -->
+
+    <DefaultViewId>{5896c1f6-797f-4440-b976-dd4178d8b59d}</DefaultViewId>
+    <DisableViewPicker>true</DisableViewPicker>
+</parameters>
